@@ -41,6 +41,7 @@ python kolsim_animation.py
 
 ## Notes
 
-- With classical RK4 and spectral derivatives, CFL ≲ 1 is required, 0.5 is safe choice if using single prescision.
-- Single and double precision runs agree closely at early times. In the turbulent regime they separate over time, as any two slightly different runs of a chaotic system do, so compare them through statistics (energy, spectra) rather than snapshots.
-- GPU runs may be slightly non-determenistic, however statistical convergence should remain the same over enough time
+- With classical RK4 and spectral derivatives, CFL ≲ 1 is required, 0.5 is safe choice if using single precision.
+- Double precision should only be used if you have a GPU without hardware support for f64 and want an even greater speedup.
+- Single and double precision runs agree closely early on. As the flow develops they separate over time there may be variance.
+- GPU runs may be slightly non-determenistic, however statistical convergence should remain the same over enough time.
